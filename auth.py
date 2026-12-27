@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-JWT_SECRET = os.getenv("JWT_SECRET")
+JWT_SECRET = os.getenv("JWT_SECRET") or "temp-render-secret-change-me"
 JWT_ALGORITHM = "HS256"
 
 if not JWT_SECRET:
